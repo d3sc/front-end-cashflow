@@ -47,9 +47,9 @@ export function TransactionProvider({ children }) {
 
     const updated = await res.json();
 
-    // setTransactions((prev) =>
-    //   prev.map((item) => (item.id === id ? updated : item)),
-    // );
+    setTransactions((prev) =>
+      prev.map((item) => (item.id === id ? updated : item)),
+    );
   };
 
   const deleteTransaction = async (id) => {
